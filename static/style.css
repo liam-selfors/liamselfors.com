@@ -68,3 +68,17 @@ h1, h2, h3, h4, h5, h6 {
 #blue {
 	background: linear-gradient(calc(var(--gradients-angle) + 3 * var(--gradients-offset)), rgba(10,10,255,0.3) 0%, rgba(0,0,0,0) 100%);
 }
+
+a.button {
+	display: inline-block;
+	margin-top: 1em;
+	padding: 0.5em 1em;
+	border: 0.1em solid currentColor;
+	border-radius: 0.4em;
+	color: inherit;
+	text-decoration: none;
+	font-size: 0.6em;
+}
+a.button:hover, a.button:focus-visible {
+	background: rgba(0,0,0,0.08);
+}
